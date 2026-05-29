@@ -1,0 +1,1 @@
+# frendy-firebase-plugin

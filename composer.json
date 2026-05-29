@@ -1,0 +1,8 @@
+{
+    "name": "frendy/firebase-plugin",
+    "description": "Firebase Admin SDK integration for WordPress plugin",
+    "type": "project",
+    "require": {
+        "kreait/firebase-php": "^7.0"
+    }
+}
